@@ -514,8 +514,8 @@ section {
 
 .project-card {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
 }
 
 .project-card {
@@ -2719,4 +2719,17 @@ footer {
 }
 .review-form-section{
     background:transparent;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background-color: #0b0f19; /* Match your dark theme */
+}
+
+.logo-img {
+    height: 40px;
+    width: auto;
+    display: block;
 }
