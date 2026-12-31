@@ -168,7 +168,7 @@ const bakerySlides = [
         bgWord: "VANILLA",
         bgColor: "#fff3d6",
         accentColor: "#a6752e",
-        image: "assests/vanillabeanswirl.jpg" // Update with your exact file name
+        image: "assests/venilla.jpg" // Update with your exact file name
     },
     {
         title: "Pearl Sugar Cinnamon Rolls",
