@@ -9,7 +9,7 @@ const members = {
         name: "Nithya Sri Dharmalingam",
         role: "Full Stack Developer | PPT Creator | Portfolio Creator",
 
-        image: "assets/team/teamLeadprofile.jpeg",
+        image: "assets/profiles/teamLeadprofile.jpeg",
 
         bio: "Team Lead at Zyra Tech, passionate about full stack development, creative presentations, and building professional portfolio websites.",
 
@@ -39,7 +39,7 @@ const members = {
         name: "R.J. Shinee",
         role: "UI/UX Designer | Presentation Maker | Frontend Developer",
 
-        image: "assets/team/shinee.jpg",
+        image: "assets/profiles/shinee.png",
 
         bio: "A creative designer and frontend developer interested in user-friendly designs, engaging presentations, and modern web experiences.",
 
