@@ -144,7 +144,7 @@ const bakerySlides = [
         bgWord: "BERRIES",
         bgColor: "#fce4ec",
         accentColor: "#b84a6f",
-        image: "assests/strawberry-Panna-Cotta.jpg" // Update with your exact file name
+        image: "assests/Strawberry-Panna-Cotta.jpg" // Update with your exact file name
     },
     {
         title: "Mint Confetti Cupcakes",
